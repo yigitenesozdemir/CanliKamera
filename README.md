@@ -10,7 +10,7 @@ Python, OpenCV, NumPy ve Pillow ile canlı görüntü işleme.
 - `python adim3_hareket.py`: hareket algılama
 - `python adim4_pelerin.py`: r ile renk seç, b ile arka plan al
 - `python adim5_efektim.py`: boşluk ile Pop-art ve Dalga arasında geçiş
-- q ile çıkış. Kamera yoksa KAYNAK değerini `"ornek/oda.mp4"` yapın.
+- q ile çıkış.
 - `python kontrol.py`: otomatik kontroller.
 
 Dalga efekti, her görüntü satırını zamana bağlı sinüs fonksiyonuyla yatay kaydırır.
